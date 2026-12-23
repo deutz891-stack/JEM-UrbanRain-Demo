@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite the research article when using this demonstration."
+title: "Urbanization and extreme precipitation: synthetic methods demonstration"
+type: software
+version: 1.0.1
+license: MIT
+authors:
+  - name: "JEM-UrbanRain-Demo contributors"
+preferred-citation:
+  type: article
+  title: "Rapid urbanization is associated with pronounced intensification of extreme precipitation"
+  authors:
+    - family-names: Dou
+      given-names: Yuchen
+    - family-names: Chen
+      given-names: Fang
+    - family-names: Yu
+      given-names: Bo
+    - family-names: Wang
+      given-names: Ning
+    - family-names: Wang
+      given-names: Lei
+  journal: "Journal of Environmental Management"
+  volume: 415
+  year: 2026
+  start: 130665
+  doi: 10.1016/j.jenvman.2026.130665
